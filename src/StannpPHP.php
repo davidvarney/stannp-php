@@ -13,7 +13,7 @@ class StannpPhp
 {
 
     protected $api_key = null;
-    public $endpoint = "https://dash.stannp.com/api/v1";
+    public $endpoint = "https://api-us1.stannp.com/v1";
     public $debug = false;
     public $ch;
 
